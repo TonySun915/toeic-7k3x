@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2563eb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="多益單字">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>多益單字天天背</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">📘 多益單字天天背</div>
+  <div class="top-right"><span id="streak" title="連續學習天數">🔥 0</span></div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-tab="today" class="on"><i>📖</i><span>今日學習</span></button>
+  <button data-tab="quiz"><i>✏️</i><span>測驗</span></button>
+  <button data-tab="mistakes"><i>🎯</i><span>錯題本</span><b id="mbadge" hidden>0</b></button>
+  <button data-tab="stats"><i>⚙️</i><span>進度設定</span></button>
+</nav>
+<main id="app" aria-live="polite"></main>
+<div id="toast" role="status"></div>
+<script src="data/words.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
